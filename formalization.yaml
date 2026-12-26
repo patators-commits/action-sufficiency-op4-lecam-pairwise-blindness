@@ -66,7 +66,7 @@ automation:
         Proved exact pairwise orthogonality of single-axis likelihood deviations under the uniform
         pair law and closed Le Cam's mixture bound via square-root-free pointwise quadratic completion.
   spend_usd: "subscription-based"
-  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704)."
+  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704). Archived on Zenodo at https://doi.org/10.5281/zenodo.25647894 (Concept DOI 10.5281/zenodo.25647893)."
 
 fidelity:
   divergences: "None: finite discrete product probabilities over Fin m -> Fin D -> Bool x Bool are represented directly without auxiliary measure-theoretic wrappers."
