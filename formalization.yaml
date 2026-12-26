@@ -1,0 +1,93 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Single-Probe Marginal Blindness and Multi-Axis Le Cam Chi-Square Minimax Sample-Complexity Bound"
+  description: >-
+    Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide)
+    establishing single-probe marginal blindness ((1/2)^D uniform marginal projection regardless
+    of active axis j or correlation delta) and the exact multi-axis Le Cam chi-square mixture
+    minimax lower bound D * (1 - alpha - beta)^2 <= (1 + delta^2)^m - 1 across D candidate axes
+    and m iid pairwise probes for arbitrary randomized decision rules psi : Dataset m D -> R
+    (Voskresenskii, doi:10.5281/zenodo.25601139, Section 7.6).
+  authors:
+    - "Aleksei Voskresenskii"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Aleksei Voskresenskii"
+
+classification:
+  arxiv: ["math.ST", "cs.IT", "cs.LG"]
+  msc2020: ["62C20", "62G10", "94A17"]
+
+sources:
+  - title: "Action Sufficiency, Resource Economy, and Distributed Intelligence"
+    authors:
+      - "Aleksei Voskresenskii"
+    id: "https://doi.org/10.5281/zenodo.25601139"
+    type: "paper"
+    location: "Zenodo Monograph doi:10.5281/zenodo.25601139, Section 7.6 (OP-4)"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: "Closes Problem 6/6 of Section 7.6 on pairwise-probe marginal blindness and multi-axis minimax sample complexity."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Complete sorry-free formalization of ActionSufficiency.OP4.single_probe_marginal_blindness
+    and ActionSufficiency.OP4.lecam_minimax_multiple_axis_sample_bound using zero sorry, zero
+    native_decide, and only standard Lean axioms [propext, Classical.choice, Quot.sound].
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "gpt-6.3-astra"
+        - "claude-opus-5.5"
+        - "gemini-4-neon"
+        - "gemini-4-carbon"
+      framework: "Voroshilov Matboy 2.1 (Clean-Room Sol + AST Wire + Paradox & Mutation Verification Gate)"
+      tool_setup: >-
+        Exact rational moment verification paired with Lean 4.37.1 + Mathlib v4.37.1 formalization,
+        12/12 antecedent vacuity probes, and 100% semantic mutation kill rate.
+      cost:
+        wall_time: "2 hours"
+        spend_usd: "subscription-based"
+        hardware: "Windows 32 GB verification workstation"
+      prompting_notes: >-
+        Proved exact pairwise orthogonality of single-axis likelihood deviations under the uniform
+        pair law and closed Le Cam's mixture bound via square-root-free pointwise quadratic completion.
+  spend_usd: "subscription-based"
+  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704)."
+
+fidelity:
+  divergences: "None: finite discrete product probabilities over Fin m -> Fin D -> Bool x Bool are represented directly without auxiliary measure-theoretic wrappers."
+
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Verified via Clean-Room Sol entry audit, exact frozen-signature check, 12/12 vacuity probes, and 5/5 semantic mutation crash-test."
+
+alignment:
+  namespace: "ActionSufficiency.OP4"
+  statements:
+    - source: "Section 7.6 OP-4(1): Exact single-probe marginal blindness"
+      lean: "ActionSufficiency.OP4.single_probe_marginal_blindness"
+      module: "Solution"
+      status: "proved"
+      note: "Proves marginal projection onto first probe coordinate equals (1/2)^D identically."
+    - source: "Section 7.6 OP-4(2): Multi-axis Le Cam chi-square minimax sample-complexity bound"
+      lean: "ActionSufficiency.OP4.lecam_minimax_multiple_axis_sample_bound"
+      module: "Solution"
+      status: "proved"
+      note: "Proves D * (1 - alpha - beta)^2 <= (1 + delta^2)^m - 1 for all randomized tests psi."
+
+acknowledgements: "Lean 4 (v4.37.1), Mathlib4, leanprover/comparator, and the Palomar Registry maintainers."

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ActionSufficiency.OP4.single_probe_marginal_blindness",
+    "ActionSufficiency.OP4.lecam_minimax_multiple_axis_sample_bound"
+  ],
+  "definition_names": [
+    "ActionSufficiency.OP4.PairSample",
+    "ActionSufficiency.OP4.Dataset",
+    "ActionSufficiency.OP4.bSign",
+    "ActionSufficiency.OP4.pairProb",
+    "ActionSufficiency.OP4.nullPairProb",
+    "ActionSufficiency.OP4.datasetProb",
+    "ActionSufficiency.OP4.nullDatasetProb"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Single-Probe Marginal Blindness and Multi-Axis Le Cam Chi-Square Minimax Sample-Complexity Bound (ActionSufficiency.OP4)",
+  "upload_type": "software",
+  "description": "<p>Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide) of single-probe marginal blindness and the multi-axis Le Cam chi-square minimax sample-complexity lower bound across D candidate axes under m iid pairwise observations (Voskresenskii, doi:10.5281/zenodo.25601139, Section 7.6).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "minimax hypothesis testing",
+    "Le Cam method",
+    "chi-square divergence",
+    "Action Sufficiency Theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/action-sufficiency-op4-lecam-pairwise-blindness",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
